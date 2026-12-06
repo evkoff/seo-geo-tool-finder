@@ -1,6 +1,8 @@
 # market-scan
 
-A Claude Code skill that scans the market every quarter for new GEO, AEO and SEO skills, plugins, MCP servers and AI-visibility service features. It compares each find with the skills, plugins and MCP servers you already have, and writes one short card per find: try, watch or drop.
+A Claude Code skill for people who do SEO, GEO or AEO work with an AI agent. You list what your work is missing, for example rank tracking, keyword volumes or tracking of AI citations. When you run it, the skill finds new skills, plugins and MCP servers that cover those needs, plus new features of AI-visibility services. You decide how often to run it: each run looks at what is new since the last run, and at least the last 90 days.
+
+It skips what you already have: it reads the skills, plugins and MCP servers installed in your Claude Code. For each new find it writes one short card: try, watch or drop. It never installs anything without your yes.
 
 A script fetches a fixed list of sources and drops what is old, small, unlicensed or already seen, so this step uses no model tokens. Claude writes at most 15 cards. A second script checks every card.
 
@@ -65,7 +67,7 @@ The default list has GitHub searches, the official MCP registry, Anthropic's ski
 
 To add a source, add a row to the table in `.claude/market-scan/sources.md`. To change the answer language, set `report_language` in the same file.
 
-`needs.md` is where you list what you still miss. Each run starts with one search pass per need, and a card says which need it covers. The template has four example needs: keyword volumes, rank tracking, backlinks and Search Console data. Edit or delete them. To search for a new need, add a row to `needs.md` and a source row with the same code in the `need` column.
+`needs.md` is where you list what you still miss. Each run starts with one search pass per need, and a card says which need it covers. The template has five example needs: keyword volumes, rank tracking, backlinks, Search Console data and AI citations. Edit or delete them. To search for a new need, add a row to `needs.md` and a source row with the same code in the `need` column.
 
 ## Safety
 

@@ -20,7 +20,7 @@ How to read the table:
   rows keep only repos with a licence and at least 10 stars (`STARS_FLOOR` in the script).
 - `match`: a keyword regex on the name and description; `\|` stands for "or".
 - `need`: the code of a need in `needs.md` this search serves. Leave it empty for a general search.
-  The four example needs of the template have searches here: change both files together.
+  The five example needs of the template have searches here: change both files together.
 
 ## Sources
 
@@ -35,6 +35,8 @@ How to read the table:
 | reg-serp | MCP registry: SERP and ranks | community | registry:serp | | NEED-RANKS |
 | reg-backlink | MCP registry: backlink | community | registry:backlink | | NEED-BACKLINKS |
 | reg-gsc | MCP registry: Search Console | community | registry:search-console | | NEED-GSC-DATA |
+| need-ai-citations | GitHub: AI visibility and citation tracking | community | ghsearch:ai visibility mcp | | NEED-AI-CITATIONS |
+| reg-ai-visibility | MCP registry: AI visibility | community | registry:visibility | | NEED-AI-CITATIONS |
 | gh-seo-claude | GitHub: SEO for Claude | community | ghsearch:seo claude | | |
 | gh-seo-skill | GitHub: SEO agent skills | community | ghsearch:seo agent skill | | |
 | gh-seo-mcp | GitHub: SEO MCP servers | community | ghsearch:seo mcp | | |

@@ -1,6 +1,6 @@
 {
   "name": "market-scan",
-  "description": "Quarterly scan of new GEO, AEO and SEO skills, plugins, MCP servers and AI-visibility service features. Each find is compared with what you already have installed and written as a short card, checked by a script.",
+  "description": "Scan of new GEO, AEO and SEO skills, plugins, MCP servers and AI-visibility service features. Each find is compared with what you already have installed and written as a short card, checked by a script.",
   "version": "1.0.0",
   "author": { "name": "Evgeniya Kolesnikov", "url": "https://github.com/evkoff" },
   "license": "MIT"
