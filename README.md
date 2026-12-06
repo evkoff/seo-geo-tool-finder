@@ -1,4 +1,4 @@
-# market-scan
+# seo-geo-tool-finder
 
 A Claude Code skill for people who do SEO, GEO or AEO work with an AI agent. You list what your work is missing, for example rank tracking, keyword volumes or tracking of AI citations. When you run it, the skill finds new skills, plugins and MCP servers that cover those needs, plus new features of AI-visibility services. You decide how often to run it: each run looks at what is new since the last run, and at least the last 90 days.
 
@@ -30,24 +30,24 @@ The card is a proposal. Nothing is installed or run until you say yes.
 As a plugin, inside Claude Code:
 
 ```
-/plugin marketplace add evkoff/market-scan
-/plugin install market-scan@market-scan
+/plugin marketplace add evkoff/seo-geo-tool-finder
+/plugin install seo-geo-tool-finder@seo-geo-tool-finder
 ```
 
 Or copy the skill folder:
 
 ```
-git clone https://github.com/evkoff/market-scan
-cp -r market-scan/skills/market-scan ~/.claude/skills/
+git clone https://github.com/evkoff/seo-geo-tool-finder
+cp -r seo-geo-tool-finder/skills/seo-geo-tool-finder ~/.claude/skills/
 ```
 
 The scripts need Python 3 and use only the standard library.
 
 ## First run
 
-Open Claude Code in your project and ask: "run the market scan" or "any new SEO skills?".
+Open Claude Code in your project and ask: "run the SEO/GEO tool finder" or "any new SEO skills?".
 
-On the first run the skill creates `.claude/market-scan/` in your project from its `templates/` folder:
+On the first run the skill creates `.claude/seo-geo-tool-finder/` in your project from its `templates/` folder:
 
 | File | Holds |
 |---|---|
@@ -65,7 +65,7 @@ The first fetch takes about two minutes, because GitHub allows 10 searches a min
 
 The default list has GitHub searches, the official MCP registry, Anthropic's skills repo and plugin lists, three vendor GitHub organisations, two awesome lists and three service changelogs.
 
-To add a source, add a row to the table in `.claude/market-scan/sources.md`. To change the answer language, set `report_language` in the same file.
+To add a source, add a row to the table in `.claude/seo-geo-tool-finder/sources.md`. To change the answer language, set `report_language` in the same file.
 
 `needs.md` is where you list what you still miss. Each run starts with one search pass per need, and a card says which need it covers. The template has five example needs: keyword volumes, rank tracking, backlinks, Search Console data and AI citations. Edit or delete them. To search for a new need, add a row to `needs.md` and a source row with the same code in the `need` column.
 
@@ -78,12 +78,12 @@ To add a source, add a row to the table in `.claude/market-scan/sources.md`. To 
 ## Tests
 
 ```
-python3 -I skills/market-scan/scripts/fetch_sources.py --self-test
-python3 -I skills/market-scan/scripts/check_cards.py --self-test
-python3 -I skills/market-scan/scripts/build_coverage_map.py --self-test
+python3 -I skills/seo-geo-tool-finder/scripts/fetch_sources.py --self-test
+python3 -I skills/seo-geo-tool-finder/scripts/check_cards.py --self-test
+python3 -I skills/seo-geo-tool-finder/scripts/build_coverage_map.py --self-test
 ```
 
-Three eval cases are in `skills/market-scan/evals/`. `grade.py` checks the file-based assertions.
+Three eval cases are in `skills/seo-geo-tool-finder/evals/`. `grade.py` checks the file-based assertions.
 
 ## License
 
