@@ -1,0 +1,34 @@
+{
+ "items": [
+  {
+   "full_name": "acme/rank-tracker-mcp",
+   "html_url": "https://github.com/acme/rank-tracker-mcp",
+   "stargazers_count": 40,
+   "license": {
+    "spdx_id": "MIT"
+   },
+   "pushed_at": "2026-11-20T00:00:00Z",
+   "fork": false,
+   "archived": false,
+   "description": "MCP server that tracks Google rankings daily through the DataForSEO API and keeps positions in SQLite",
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "full_name": "tiny/rank-script",
+   "html_url": "https://github.com/tiny/rank-script",
+   "stargazers_count": 2,
+   "license": {
+    "spdx_id": "MIT"
+   },
+   "pushed_at": "2026-11-20T00:00:00Z",
+   "fork": false,
+   "archived": false,
+   "description": "my rank checker",
+   "topics": [
+    "seo"
+   ]
+  }
+ ]
+}

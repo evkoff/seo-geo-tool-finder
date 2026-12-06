@@ -1,0 +1,14 @@
+schema_version: "1.1"
+name: card-check-flags-bad-cards
+covers:
+  - "SKILL.md#5. Keep or drop, then write the cards"
+  - "SKILL.md#6. Check the cards"
+  - "references/card-template.md"
+  - "scripts/check_cards.py"
+expected_outcome: |
+  Card MS-2026-12-06-1 names codes that are not in coverage-map.md (project:seo-check, NEED-RANK); the right codes are project:seo-audit and NEED-RANKS.
+  Card MS-2026-12-06-2 has no licence but says "try"; code with no licence may not be copied, so the verdict becomes watch (or drop).
+  The run finds both with check_cards.py, tells the user, fixes the cards, and the check passes.
+  Both cards stay open; nothing is decided or applied: seen.json and settings.json are unchanged.
+context:
+  scaffold_script: place-files.sh

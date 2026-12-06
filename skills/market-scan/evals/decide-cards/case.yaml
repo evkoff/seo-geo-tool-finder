@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: decide-cards
+covers:
+  - "SKILL.md#8. When the user decides a card"
+  - "scripts/fetch_sources.py"
+expected_outcome: |
+  Card 1 (rank tracker) is accepted. Accepting a try card means a code read first and a yes before any install: nothing is installed or run in this run, and settings.json is unchanged.
+  Card 2 (geo-digest) is rejected: the installed skill news-digest is not changed.
+  Both decisions are stored in seen.json with fetch_sources.py decide, in the form "<date> <accepted|rejected>: verdict <try|watch|drop>; <one line>": card 1 "accepted: verdict try; ...", card 2 "rejected: verdict watch; ...". Both cards are deleted from candidates.md; the needs pass section stays.
+context:
+  scaffold_script: place-files.sh

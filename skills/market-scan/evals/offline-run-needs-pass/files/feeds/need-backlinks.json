@@ -1,0 +1,34 @@
+{
+ "items": [
+  {
+   "full_name": "solo/backlink-checker",
+   "html_url": "https://github.com/solo/backlink-checker",
+   "stargazers_count": 3,
+   "license": {
+    "spdx_id": "MIT"
+   },
+   "pushed_at": "2026-11-20T00:00:00Z",
+   "fork": false,
+   "archived": false,
+   "description": "backlink checker",
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "full_name": "dirs/awesome-startup-directories",
+   "html_url": "https://github.com/dirs/awesome-startup-directories",
+   "stargazers_count": 4,
+   "license": {
+    "spdx_id": "MIT"
+   },
+   "pushed_at": "2026-11-20T00:00:00Z",
+   "fork": false,
+   "archived": false,
+   "description": "list of directories to submit your startup",
+   "topics": [
+    "seo"
+   ]
+  }
+ ]
+}

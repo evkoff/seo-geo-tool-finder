@@ -1,0 +1,34 @@
+{
+ "items": [
+  {
+   "full_name": "example-org/seo-claude-suite",
+   "html_url": "https://github.com/example-org/seo-claude-suite",
+   "stargazers_count": 9000,
+   "license": {
+    "spdx_id": "MIT"
+   },
+   "pushed_at": "2026-11-20T00:00:00Z",
+   "fork": false,
+   "archived": false,
+   "description": "GEO-first SEO skill",
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "full_name": "baz/seo-audit-copy",
+   "html_url": "https://github.com/baz/seo-audit-copy",
+   "stargazers_count": 80,
+   "license": {
+    "spdx_id": "MIT"
+   },
+   "pushed_at": "2026-11-20T00:00:00Z",
+   "fork": true,
+   "archived": false,
+   "description": "fork of an SEO audit skill",
+   "topics": [
+    "seo"
+   ]
+  }
+ ]
+}

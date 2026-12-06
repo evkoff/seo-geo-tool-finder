@@ -1,0 +1,17 @@
+{
+ "items": [
+  {
+   "full_name": "foo/keyword-volume-skill",
+   "html_url": "https://github.com/foo/keyword-volume-skill",
+   "stargazers_count": 50,
+   "license": null,
+   "pushed_at": "2026-11-20T00:00:00Z",
+   "fork": false,
+   "archived": false,
+   "description": "Claude skill: keyword volumes from Google Ads Keyword Planner",
+   "topics": [
+    "seo"
+   ]
+  }
+ ]
+}
