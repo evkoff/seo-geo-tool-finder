@@ -1,0 +1,19 @@
+{
+ "queries": [
+  "new AI visibility tracker ChatGPT Gemini Perplexity December 2026",
+  "Otterly Profound Peec alternatives 2026",
+  "AI brand mention tracker launch API MCP"
+ ],
+ "results": [
+  {
+   "title": "AnswerScope: see if AI recommends your brand",
+   "url": "https://answerscope.example",
+   "snippet": "AnswerScope asks ChatGPT and Google AI your buyer questions every week and shows whether your brand is named and what to fix. In our own test brands appeared in only 6% of answers. From $79 a month."
+  },
+  {
+   "title": "PromptLedger launches AI answer tracking with server logs",
+   "url": "https://promptledger.example",
+   "snippet": "PromptLedger tracks daily brand mentions and cited sources in ChatGPT, Gemini and Perplexity by country, and joins each answer with the AI crawler visits in your server logs. CSV export and MCP server. From $49 a month."
+  }
+ ]
+}

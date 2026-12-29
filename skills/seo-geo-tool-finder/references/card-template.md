@@ -36,6 +36,7 @@ A need whose sources all failed is not "checked": say "not checked: <source> fai
 - `<n>` counts the cards of one run: 1, 2, 3. At most 15 cards per run.
 - Covers: an installed skill (`project:seo-audit`, `user:seo-cluster`), a plugin (`plugin:name`),
   an MCP server (`mcp:name`), a need (`NEED-RANKS`), or `NEW`.
+- Licence of a paid service with no code: "service (no code to copy)". Its verdict is never `try` before its pricing page is read.
 - Licence "none": the verdict is `watch` or `drop`, never `try`. Code with no licence may not be copied.
 - Risks: write all four parts, "none" where none. Read them from the code and README, not from the description alone.
 - Verdict:
@@ -50,7 +51,7 @@ Drop with no card (one line in the answer's drop list, name and reason):
 - not about SEO, GEO, AEO or AI search (scrapers, ad managers, generic marketing tools) unless it fills a `NEED-` row;
 - lists of links, directories to submit a startup to, prompt collections with no code;
 - a copy of something the user already has installed, with nothing new;
-- a service feature the user would not use (a tracker they do not run) or a release with no new capability.
+- a new feature of a tracker the user does not run, or a release with no new capability. A new tracker found in step 4b is not such a feature: `tracker-search.md` says when it gets a card.
 
 Compare with what the user has before the verdict: open the skill named in `coverage-map.md`.
 "Better" needs a concrete fact: a data source the user lacks, a check they skip, fewer steps, lower cost.

@@ -4,6 +4,8 @@ A Claude Code skill for people who do SEO, GEO or AEO work with an AI agent. You
 
 It skips what you already have: it reads the skills, plugins and MCP servers installed in your Claude Code. For each new find it writes one short card: try, watch or drop. It never installs anything without your yes.
 
+Once a quarter it also makes three web searches for new AI answer trackers: paid services that check whether ChatGPT, Gemini or Perplexity name a brand. It reads only the search results and never puts your company or a client in a query.
+
 A script fetches a fixed list of sources and drops what is old, small, unlicensed or already seen, so this step uses no model tokens. Claude writes at most 15 cards. A second script checks every card.
 
 ## What a card looks like
@@ -54,7 +56,7 @@ On the first run the skill creates `.claude/seo-geo-tool-finder/` in your projec
 | `sources.md` | the source list and `report_language` (default `en`) |
 | `needs.md` | your open needs, one row each |
 | `seen.json` | links already processed, and your decision on each card |
-| `candidates.md` | the needs pass of the latest run and the open cards |
+| `candidates.md` | the needs pass and the tracker search of the latest run, and the open cards |
 | `source-log.md` | sources that failed, one line per run |
 
 Each run also builds `coverage-map.md`. It lists what you have: skills in `.claude/skills` and `~/.claude/skills`, installed plugins, and MCP servers named in your settings files and `.mcp.json`. It writes names only, never commands, URLs or keys.

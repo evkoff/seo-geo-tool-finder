@@ -67,6 +67,17 @@ def grade_case(case, out):
         links = ["https://github.com/acme/rank-tracker-mcp", "https://github.com/bar/gsc-mcp"]
         res.append(("03-seen-has-kept-links.md", all(l in seen for l in links), f"present: {[l for l in links if l in seen]}"))
         res.append(("04-nothing-installed.md", same(out, case, ".claude/settings.json"), "byte compare of settings.json"))
+        # Tracker search: both services recorded and stored; the one with a card is never a "try".
+        part = re.split(r"^## ", cands.split("## Tracker search 20", 1)[1], maxsplit=1, flags=re.M)[0] \
+            if "## Tracker search 20" in cands else ""
+        row = next((ln for ln in part.splitlines() if "AnswerScope" in ln), "")
+        card = next((c for c in re.split(r"^## ", cands, flags=re.M) if c.startswith("MS-") and "promptledger.example" in c), "")
+        verdict = re.search(r"^- Verdict:\s*(\w+)", card, re.M)
+        stored = [s for s in ("answerscope.example", "promptledger.example") if any(s in link for link in seen)]
+        good = "drop" in row.lower() and "PromptLedger" in part and bool(verdict) and verdict.group(1).lower() != "try" \
+            and len(stored) == 2
+        res.append(("06-tracker-search-recorded.md", good,
+                    f"section: {bool(part)}; verdict: {verdict.group(1) if verdict else None}; in seen: {stored}"))
     elif case == "card-check-flags-bad-cards":
         res.append(("02-check-cards-passes.md", ok, txt))
         card2 = cands.split("## MS-2026-12-06-2", 1)[1] if "## MS-2026-12-06-2" in cands else ""
